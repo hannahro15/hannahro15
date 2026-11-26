@@ -90,10 +90,10 @@ I've competed in six Code Institute team hackathons and was Scrum Master in four
 - **[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: maintaining it as an open source project, see Open Source above.
 - **[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: maintaining it as an open source project, see Open Source above.
 - **[Portfolio Site](https://github.com/hannahro15/Hannah-Portfolio-Site)**: continuously improving it with new projects and updates.
-- **AWS SimuLearn: Cloud Practitioner** on AWS Skill Builder: hands-on labs solving simulated customer problems with AWS services.
 
 ## Education & Certifications
 
+- **AWS SimuLearn: Cloud Practitioner** — AWS Skill Builder: hands-on labs solving simulated customer problems with AWS services (November 2026)
 - **AWS Certified Cloud Practitioner** (September 2026)
 - **Data Consultant Academy** — Sparta Global (April 2025 – August 2025), followed by post-academy upskilling
 - **Level 5 Diploma in Web Application Development** — Code Institute (January 2024 – January 2025)
