@@ -20,7 +20,7 @@ I'm organised, communicate clearly and work well in Agile teams, often as Scrum 
 
 A job tools platform with an application tracker, notes, and interview prep page plus authentication so each user's data stays private. It's designed for neurodivergent jobseekers. More features will be added over time, such as a dashboard of job application stats and a neurodivergent support page.
 
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM, Vitest · [Live site](https://job-tools-platform.vercel.app)
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM · [Live site](https://job-tools-platform.vercel.app)
 
 ### [Ready, Steady, Eat!](https://github.com/hannahro15/ready-steady-eat)
 
