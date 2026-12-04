@@ -44,12 +44,15 @@ A theme park ride review site where users can search rides by park and create, e
 
 ### Maintainer
 
+**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a platform for maintainers to upload and share open source projects for developers to contribute to. It's aimed at smaller open source projects. I started it as an open source project from the beginning in December 2026. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
+
 **[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025 and decided to make it open source so others can get involved. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
 
 **[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: my own idea for a music-themed match-3 puzzle game, combining Candy Crush and music, with level objectives, timed challenges, and limited moves and lives. I started it in December 2025 by building the game board and some basic logic from a YouTube tutorial, then developed the rest on my own with GitHub Copilot, including most of the game logic, the basic design and 20 levels, before making it open source in November 2026. It's built to be accessible, with keyboard controls and screen reader support. I tested the game logic with Jest and code coverage. Tests and linting now run in GitHub Actions, and the site only deploys if they pass. **Stack:** HTML, CSS, JavaScript (ES modules), Jest, GitHub Actions · [Live site](https://hannahro15.github.io/Musical-Match-Saga/)
 
-Contributions are welcome on both! Each one has a contributing guide and good first issues to get started:
+Contributions are welcome on all three! Each one has a contributing guide and good first issues to get started:
 
+- Open Source Discovery Platform: [contributing guide](https://github.com/hannahro15/open-source-discovery-platform/blob/main/CONTRIBUTING.md) · [good first issues](https://github.com/hannahro15/open-source-discovery-platform/contribute)
 - Escape Room: [contributing guide](https://github.com/hannahro15/classical-music-themed-escape-room/blob/main/CONTRIBUTING.md) · [good first issues](https://github.com/hannahro15/classical-music-themed-escape-room/contribute)
 - Musical Match Saga: [contributing guide](https://github.com/hannahro15/Musical-Match-Saga/blob/main/CONTRIBUTING.md) · [good first issues](https://github.com/hannahro15/Musical-Match-Saga/contribute)
 
