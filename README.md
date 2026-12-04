@@ -83,14 +83,6 @@ I've competed in six Code Institute team hackathons and was Scrum Master in four
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![React Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
 
-## Currently Working On
-
-- **[Job Tools Platform](https://github.com/hannahro15/Job-tools-platform)**: still building it, see Selected Projects above.
-- **[Music Theory App](https://github.com/hannahro15/music-theory-app)**: still building it, see Selected Projects above.
-- **[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: maintaining it as an open source project, see Open Source above.
-- **[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: maintaining it as an open source project, see Open Source above.
-- **[Portfolio Site](https://github.com/hannahro15/Hannah-Portfolio-Site)**: continuously improving it with new projects and updates.
-
 ## Education & Certifications
 
 - **AWS SimuLearn: Cloud Practitioner** — AWS Skill Builder: hands-on labs solving simulated customer problems with AWS services (November 2026)
