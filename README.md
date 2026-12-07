@@ -44,7 +44,7 @@ A theme park ride review site where users can search rides by park and create, e
 
 ### Maintainer
 
-**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a platform for maintainers to upload and share open source projects for developers to contribute to. It's aimed at smaller open source projects. I started it as an open source project from the beginning in December 2026. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
+**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a site for finding small open source projects looking for contributors. Anyone can submit a project, and each one is reviewed before it's listed. I started it in December 2026 as an open source project from day one. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
 
 **[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025 and decided to make it open source so others can get involved. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
 
