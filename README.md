@@ -61,7 +61,7 @@ Contributions are welcome on all three! Each one has a contributing guide and go
 I contribute to open source projects, including:
 
 - **[Minesweeper](https://github.com/v-gajjar/Minesweeper)**: [unit tests for the board logic](https://github.com/v-gajjar/Minesweeper/pull/242), [component tests](https://github.com/v-gajjar/Minesweeper/pull/254) for the game board, and [Open Graph tags](https://github.com/v-gajjar/Minesweeper/pull/260) for link previews · [All my merged Minesweeper PRs](https://github.com/v-gajjar/Minesweeper/pulls?q=is%3Apr+author%3Ahannahro15+is%3Amerged)
-- **[Phuzzle](https://github.com/NickTheDevOpsGuy/phuzzle)**: a [fix for touch controls on mobile](https://github.com/NickTheDevOpsGuy/phuzzle/pull/208)
+- **[Phuzzle](https://github.com/NickTheDevOpsGuy/phuzzle)**: a [fix for touch controls on mobile](https://github.com/NickTheDevOpsGuy/phuzzle/pull/208) · [All my merged Phuzzle PRs](https://github.com/NickTheDevOpsGuy/phuzzle/pulls?q=is%3Apr+author%3Ahannahro15+is%3Amerged)
 
 ## Selected Hackathon Projects
 
