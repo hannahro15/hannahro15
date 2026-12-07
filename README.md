@@ -18,21 +18,21 @@ I'm organised, communicate clearly and work well in Agile teams, often as Scrum 
 
 ### [Job Tools Platform](https://github.com/hannahro15/Job-tools-platform)
 
-A job tools platform with an application tracker, notes, and interview prep page plus authentication so each user's data stays private. It's designed for neurodivergent jobseekers. More features will be added over time, such as a dashboard of job application stats and a neurodivergent support page.
+A job tools platform with an application tracker, notes and an interview prep page, plus authentication so each user's data stays private. It's designed for neurodivergent jobseekers. More features will be added over time, such as a dashboard of job application stats and a neurodivergent support page.
 
 **Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM · [Live site](https://job-tools-platform.vercel.app)
-
-### [Ready, Steady, Eat!](https://github.com/hannahro15/ready-steady-eat)
-
-A full-stack e-commerce food shop with user accounts, product search and filtering, a shopping basket, and Stripe payments.
-
-**Stack:** Python, Django, PostgreSQL, AWS S3, Stripe · [Live site](https://ready-steady-eat-8febfd678f9f.herokuapp.com/)
 
 ### [Music Theory App](https://github.com/hannahro15/music-theory-app)
 
 An interactive music theory learning app. Explore scales, intervals, 7th-chord arpeggios and a musical glossary on rendered sheet music, then test yourself with a classical music quiz.
 
 **Stack:** React, React Router, React Bootstrap, VexFlow, Vite · [Live site](https://hannahro15.github.io/music-theory-app/)
+
+### [Ready, Steady, Eat!](https://github.com/hannahro15/ready-steady-eat)
+
+A full-stack e-commerce food shop with user accounts, product search and filtering, a shopping basket, and Stripe payments.
+
+**Stack:** Python, Django, PostgreSQL, AWS S3, Stripe · [Live site](https://ready-steady-eat-8febfd678f9f.herokuapp.com/)
 
 ### [UK Rides Review Hub](https://github.com/hannahro15/Theme-park-ride-reviews-site)
 
