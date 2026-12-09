@@ -20,41 +20,41 @@ I'm organised, communicate clearly and work well in Agile teams, often as Scrum 
 
 A job tools platform with an application tracker, notes and an interview prep page, plus authentication so each user's data stays private. It's designed for neurodivergent jobseekers. More features will be added over time, such as a dashboard of job application stats and a neurodivergent support page.
 
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM · [Repo](https://github.com/hannahro15/Job-tools-platform) · [Live site](https://job-tools-platform.vercel.app)
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM · [Live site](https://job-tools-platform.vercel.app)
 
 ### [Music Theory App](https://github.com/hannahro15/music-theory-app)
 
 An interactive music theory learning app. Explore scales, intervals, 7th-chord arpeggios and a musical glossary on rendered sheet music, then test yourself with a classical music quiz.
 
-**Stack:** React, React Router, React Bootstrap, VexFlow, Vite · [Repo](https://github.com/hannahro15/music-theory-app) · [Live site](https://hannahro15.github.io/music-theory-app/)
+**Stack:** React, React Router, React Bootstrap, VexFlow, Vite · [Live site](https://hannahro15.github.io/music-theory-app/)
 
 ### [Ready, Steady, Eat!](https://github.com/hannahro15/ready-steady-eat)
 
 A full-stack e-commerce food shop with user accounts, product search and filtering, a shopping basket, and Stripe payments.
 
-**Stack:** Python, Django, PostgreSQL, AWS S3, Stripe · [Repo](https://github.com/hannahro15/ready-steady-eat) · [Live site](https://ready-steady-eat-8febfd678f9f.herokuapp.com/)
+**Stack:** Python, Django, PostgreSQL, AWS S3, Stripe · [Live site](https://ready-steady-eat-8febfd678f9f.herokuapp.com/)
 
 ### [UK Rides Review Hub](https://github.com/hannahro15/Theme-park-ride-reviews-site)
 
 A theme park ride review site where users can search rides by park and create, edit and delete their own reviews.
 
-**Stack:** Python, Flask, MongoDB · [Repo](https://github.com/hannahro15/Theme-park-ride-reviews-site) · [Live site](https://theme-park-reviews-website-f1f235eaa19d.herokuapp.com/)
+**Stack:** Python, Flask, MongoDB · [Live site](https://theme-park-reviews-website-f1f235eaa19d.herokuapp.com/)
 
 ### More Projects
 
-- **[Movie Search App](https://github.com/hannahro15/movies-api-project)**: search for films and browse results from the OMDb API as cards with posters and key details. **Stack:** React, Vite, React Bootstrap · [Repo](https://github.com/hannahro15/movies-api-project) · [Live site](https://hannahro15.github.io/movies-api-project/)
-- **[Manchester Tourist Website](https://github.com/hannahro15/Manchester-Tourist-Project)**: a tourist guide to Manchester with attractions, food and drink, hotels and transport, plus a Manchester-themed memory game. **Stack:** HTML, CSS, JavaScript · [Repo](https://github.com/hannahro15/Manchester-Tourist-Project) · [Live site](https://hannahro15.github.io/Manchester-Tourist-Project/)
-- **[The Manchester Cattery](https://github.com/hannahro15/Cattery-project)**: a responsive website for a fictional cattery, with services, a gallery and a contact form. **Stack:** HTML, CSS · [Repo](https://github.com/hannahro15/Cattery-project) · [Live site](https://hannahro15.github.io/Cattery-project/)
+- **[Movie Search App](https://github.com/hannahro15/movies-api-project)**: search for films and browse results from the OMDb API as cards with posters and key details. **Stack:** React, Vite, React Bootstrap · [Live site](https://hannahro15.github.io/movies-api-project/)
+- **[Manchester Tourist Website](https://github.com/hannahro15/Manchester-Tourist-Project)**: a tourist guide to Manchester with attractions, food and drink, hotels and transport, plus a Manchester-themed memory game. **Stack:** HTML, CSS, JavaScript · [Live site](https://hannahro15.github.io/Manchester-Tourist-Project/)
+- **[The Manchester Cattery](https://github.com/hannahro15/Cattery-project)**: a responsive website for a fictional cattery, with services, a gallery and a contact form. **Stack:** HTML, CSS · [Live site](https://hannahro15.github.io/Cattery-project/)
 
 ## Open Source
 
 ### Maintainer
 
-**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a site for finding small open source projects looking for contributors. Anyone can submit a project, and each one is reviewed before it's listed. I started it in December 2026 as an open source project from day one. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Repo](https://github.com/hannahro15/open-source-discovery-platform) · [Live site](https://open-source-discovery-platform.vercel.app)
+**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a site for finding small open source projects looking for contributors. Anyone can submit a project, and each one is reviewed before it's listed. I started it in December 2026 as an open source project from day one. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
 
-**[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: my own idea for a music-themed match-3 puzzle game, with level objectives, timed challenges, and limited moves and lives. I built the board from a YouTube tutorial in December 2025, then developed the rest on my own, using GitHub Copilot for much of the complex game logic, and made it open source in November 2026. It's accessible with keyboard controls and screen reader support, and Jest tests and linting run in GitHub Actions before each deploy. **Stack:** HTML, CSS, JavaScript (ES modules), Jest, GitHub Actions · [Repo](https://github.com/hannahro15/Musical-Match-Saga) · [Live site](https://hannahro15.github.io/Musical-Match-Saga/)
+**[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: my own idea for a music-themed match-3 puzzle game, with level objectives, timed challenges, and limited moves and lives. I built the board from a YouTube tutorial in December 2025, then developed the rest on my own, using GitHub Copilot for much of the complex game logic, and made it open source in November 2026. It's accessible with keyboard controls and screen reader support, and Jest tests and linting run in GitHub Actions before each deploy. **Stack:** HTML, CSS, JavaScript (ES modules), Jest, GitHub Actions · [Live site](https://hannahro15.github.io/Musical-Match-Saga/)
 
-**[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a prototype of a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025, partly with AI assistance, and made it open source so others can get involved. **Stack:** React, Vite · [Repo](https://github.com/hannahro15/classical-music-themed-escape-room) · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
+**[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a prototype of a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025, partly with AI assistance, and made it open source so others can get involved. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
 
 Contributions are welcome on all three! Each one has a contributing guide and good first issues to get started:
 
@@ -73,9 +73,9 @@ I contribute to open source projects, including:
 
 I've competed in six Code Institute team hackathons and was Scrum Master in four, running the team's Agile workflow from planning to delivery. All four of those teams placed in the top three, with two 1st places, a 2nd and a 3rd. Here are my three most recent as Scrum Master.
 
-- **[Purranormal](https://github.com/hannahro15/CI-Halloween-Hackathon-25)**, Halloween Hackathon (October 2025), **🥈 2nd place**: a spooky-themed app that matches witches with mystical cat familiars. Scrum Master, coordinating the team's delivery. I also set up the Django project and Heroku deployment, worked on the front-end including the Halloween-styled 404 and 500 pages, and helped with last-minute bug fixes. **Stack:** Python, Django · [Repo](https://github.com/hannahro15/CI-Halloween-Hackathon-25) · [Live site](https://purranormal-26af1e8cdfe0.herokuapp.com/)
-- **[Love.exe](https://github.com/hannahro15/CI-Feb25-hackathon)**, February Hackathon (February 2025), **🥇 1st place**: an inclusive dating app that helps people find real-life events, dates and friendships. Scrum Master and front-end. **Stack:** Python, Django · [Repo](https://github.com/hannahro15/CI-Feb25-hackathon) · [Live site](https://dating-events-app-512687071453.herokuapp.com/)
-- **[Script to Sound](https://github.com/hannahro15/Nov24Hackathon)**, November Hackathon (November 2024), **🥉 3rd place**: an accessibility-themed text-to-speech app. Scrum Master, plus I built the Contact and FAQ pages. **Stack:** Python, Django · [Repo](https://github.com/hannahro15/Nov24Hackathon) · [Live site](https://script-to-sound-f697c5a0720c.herokuapp.com/)
+- **[Purranormal](https://github.com/hannahro15/CI-Halloween-Hackathon-25)**, Halloween Hackathon (October 2025), **🥈 2nd place**: a spooky-themed app that matches witches with mystical cat familiars. Scrum Master, coordinating the team's delivery. I also set up the Django project and Heroku deployment, worked on the front-end including the Halloween-styled 404 and 500 pages, and helped with last-minute bug fixes. **Stack:** Python, Django · [Live site](https://purranormal-26af1e8cdfe0.herokuapp.com/)
+- **[Love.exe](https://github.com/hannahro15/CI-Feb25-hackathon)**, February Hackathon (February 2025), **🥇 1st place**: an inclusive dating app that helps people find real-life events, dates and friendships. Scrum Master and front-end. **Stack:** Python, Django · [Live site](https://dating-events-app-512687071453.herokuapp.com/)
+- **[Script to Sound](https://github.com/hannahro15/Nov24Hackathon)**, November Hackathon (November 2024), **🥉 3rd place**: an accessibility-themed text-to-speech app. Scrum Master, plus I built the Contact and FAQ pages. **Stack:** Python, Django · [Live site](https://script-to-sound-f697c5a0720c.herokuapp.com/)
 
 ## Tech Stack
 
