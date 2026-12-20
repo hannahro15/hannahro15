@@ -10,7 +10,7 @@ I'm organised, communicate clearly and work well in Agile teams, often as Scrum 
 
 📍 Looking for junior developer or tech roles (weekday daytime or flexible hours), hybrid in Manchester or remote within the UK.
 
-🥇 Code Institute team hackathons: two wins, plus 2nd and 3rd places · Open source maintainer and contributor · Level 5 Diploma in Web Application Development (Code Institute) · AWS Certified Cloud Practitioner
+🥇 Code Institute team hackathons: two wins, plus 2nd and 3rd places · Open source maintainer of 3 projects (250+ merged PRs from 90+ contributors) and contributor · Level 5 Diploma in Web Application Development (Code Institute) · AWS Certified Cloud Practitioner
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hannaholbrich/) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hannahro15.github.io/Hannah-Portfolio-Site)
 
