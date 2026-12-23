@@ -68,6 +68,7 @@ I contribute to open source projects, including:
 
 - **[Minesweeper](https://github.com/v-gajjar/Minesweeper)**: [unit tests for the board logic](https://github.com/v-gajjar/Minesweeper/pull/242), [component tests](https://github.com/v-gajjar/Minesweeper/pull/254) for the game board, and [Open Graph tags](https://github.com/v-gajjar/Minesweeper/pull/260) for link previews · [All my merged Minesweeper PRs](https://github.com/v-gajjar/Minesweeper/pulls?q=is%3Apr+author%3Ahannahro15+is%3Amerged)
 - **[Phuzzle](https://github.com/NickTheDevOpsGuy/phuzzle)**: a [fix for touch controls on mobile](https://github.com/NickTheDevOpsGuy/phuzzle/pull/208) · [All my merged Phuzzle PRs](https://github.com/NickTheDevOpsGuy/phuzzle/pulls?q=is%3Apr+author%3Ahannahro15+is%3Amerged)
+- **[Zentro](https://github.com/Ayaan-20-11/Zentro-)**: accessibility fixes with tests, including a [page language and visible keyboard focus](https://github.com/Ayaan-20-11/Zentro-/pull/247) and [hiding decorative elements from screen readers](https://github.com/Ayaan-20-11/Zentro-/pull/126), plus [navbar button styling](https://github.com/Ayaan-20-11/Zentro-/pull/269) · [All my merged Zentro PRs](https://github.com/Ayaan-20-11/Zentro-/pulls?q=is%3Apr+author%3Ahannahro15+is%3Amerged)
 
 ## Selected Hackathon Projects
 
