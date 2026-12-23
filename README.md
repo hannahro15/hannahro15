@@ -2,15 +2,15 @@
 
 ## About Me
 
-I'm a software developer with a music background, always building something new and learning as I go. I use React, JavaScript and TypeScript on the front end, and love working with Python, Django and SQL on the back end. I also enjoy working with data and have completed various data-related projects.
+I'm a junior software developer in Manchester with a music background. I build full-stack web apps with React, Next.js and TypeScript on the front end, and Python, Django and SQL on the back end. I maintain three open source projects, where I've reviewed and merged 280+ pull requests from 95+ contributors, and I contribute to other people's projects too. I'm always building something of my own to keep learning.
 
 I'm neurodivergent, which brings a fresh perspective and strengths like excellent attention to detail, so I'm quick to spot errors that others miss. It's also why I care about making apps accessible and inclusive, like my Job Tools Platform, which I'm building with neurodivergent jobseekers in mind.
 
 I'm organised, communicate clearly and work well in Agile teams, often as Scrum Master in hackathons.
 
-📍 Looking for junior developer or tech roles (weekday daytime or flexible hours), hybrid in Manchester or remote within the UK.
+📍 Looking for junior developer or tech roles (weekday daytime or flexible hours), preferably hybrid in Manchester or remote within the UK.
 
-🥇 Code Institute team hackathons: two wins, plus 2nd and 3rd places · Open source maintainer of 3 projects (250+ merged PRs from 90+ contributors) and contributor · Level 5 Diploma in Web Application Development (Code Institute) · AWS Certified Cloud Practitioner
+🥇 Code Institute team hackathons: two wins, plus 2nd and 3rd places · Level 5 Diploma in Web Application Development (Code Institute) · AWS Certified Cloud Practitioner
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hannaholbrich/) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hannahro15.github.io/Hannah-Portfolio-Site)
 
@@ -54,7 +54,7 @@ A theme park ride review site where users can search rides by park and create, e
 
 **[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: my own idea for a music-themed match-3 puzzle game, with level objectives, timed challenges, and limited moves and lives. I built the board from a YouTube tutorial in December 2025, then developed the rest on my own, using GitHub Copilot for much of the complex game logic, and made it open source in November 2026. Since then I've reviewed and merged [150+ pull requests](https://github.com/hannahro15/Musical-Match-Saga/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 50+ contributors. It's accessible with keyboard controls and screen reader support, and it has a Jest test suite and linting that I run before each deploy, and a GitHub Actions workflow that deploys it and checks the live site. **Stack:** HTML, CSS, JavaScript (ES modules), Jest, ESLint, GitHub Actions · [Live site](https://hannahro15.github.io/Musical-Match-Saga/)
 
-**[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a prototype of a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025, partly with AI assistance, and made it open source so others can get involved. Since then I've reviewed and merged [50+ pull requests](https://github.com/hannahro15/classical-music-themed-escape-room/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from nearly 20 contributors. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
+**[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a prototype of a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025, partly with AI assistance, and made it open source so others can get involved. Since then I've reviewed and merged [70+ pull requests](https://github.com/hannahro15/classical-music-themed-escape-room/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 20+ contributors. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
 
 Contributions are welcome on all three! Each one has a contributing guide and good first issues to get started:
 
