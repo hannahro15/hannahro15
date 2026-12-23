@@ -18,9 +18,9 @@ I'm organised, communicate clearly and work well in Agile teams, often as Scrum 
 
 ### [Job Tools Platform](https://github.com/hannahro15/Job-tools-platform)
 
-A job tools platform with an application tracker, notes and an interview prep page, plus authentication so each user's data stays private. It's designed for neurodivergent jobseekers. More features are on the way, including a dashboard of job application stats and a neurodivergent support page.
+Helps neurodivergent jobseekers stay organised, with an application tracker, notes and an interview prep page. Users sign in, so their data stays private. Entries are validated on the server, with Vitest tests for the validation rules. More features are on the way, including a dashboard of job application stats and a neurodivergent support page.
 
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM · [Live site](https://job-tools-platform.vercel.app)
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Clerk (authentication), PostgreSQL (Neon), Drizzle ORM, Vitest · [Live site](https://job-tools-platform.vercel.app)
 
 ### [Music Theory App](https://github.com/hannahro15/music-theory-app)
 
@@ -50,7 +50,7 @@ A theme park ride review site where users can search rides by park and create, e
 
 ### Maintainer
 
-**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a site for finding small open source projects looking for contributors. Anyone can submit a project, and each one is reviewed before it's listed. I started it in December 2026 as an open source project from day one. So far I've reviewed and merged [45+ pull requests](https://github.com/hannahro15/open-source-discovery-platform/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 20+ contributors. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
+**[Open Source Discovery Platform](https://github.com/hannahro15/open-source-discovery-platform)**: a site for finding small open source projects looking for contributors. Anyone can submit a project, and each one is reviewed before it's listed. I started it in December 2026 as an open source project from day one. So far I've reviewed and merged [50+ pull requests](https://github.com/hannahro15/open-source-discovery-platform/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 25+ contributors. **Stack:** Next.js, React, TypeScript, Tailwind CSS · [Live site](https://open-source-discovery-platform.vercel.app)
 
 **[Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga)**: my own idea for a music-themed match-3 puzzle game, with level objectives, timed challenges, and limited moves and lives. I built the board from a YouTube tutorial in December 2025, then developed the rest on my own, using GitHub Copilot for much of the complex game logic, and made it open source in November 2026. Since then I've reviewed and merged [150+ pull requests](https://github.com/hannahro15/Musical-Match-Saga/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 50+ contributors. It's accessible with keyboard controls and screen reader support, and it has a Jest test suite and linting that I run before each deploy, and a GitHub Actions workflow that deploys it and checks the live site. **Stack:** HTML, CSS, JavaScript (ES modules), Jest, ESLint, GitHub Actions · [Live site](https://hannahro15.github.io/Musical-Match-Saga/)
 
