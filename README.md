@@ -56,6 +56,8 @@ A theme park ride review site where users can search rides by park and create, e
 
 **[Classical Music Themed Escape Room](https://github.com/hannahro15/classical-music-themed-escape-room)**: a prototype of a free online escape room with music theory puzzles inspired by classical music. I started building it in November 2025, partly with AI assistance, and made it open source so others can get involved. Since then I've reviewed and merged [70+ pull requests](https://github.com/hannahro15/classical-music-themed-escape-room/pulls?q=is%3Apr+is%3Amerged+-author%3Ahannahro15+-author%3Aapp%2Fcopilot-swe-agent) from 20+ contributors. **Stack:** React, Vite · [Live site](https://hannahro15.github.io/classical-music-themed-escape-room/)
 
+I use Claude Code to help draft and update issues across these projects, and I check each one so it's clear for contributors to pick up.
+
 Contributions are welcome on all three! Each one has a contributing guide and good first issues to get started:
 
 - Open Source Discovery Platform: [contributing guide](https://github.com/hannahro15/open-source-discovery-platform/blob/main/CONTRIBUTING.md) · [good first issues](https://github.com/hannahro15/open-source-discovery-platform/contribute)
