@@ -97,8 +97,7 @@ I've competed in six Code Institute team hackathons and was Scrum Master in four
 
 ## Education & Certifications
 
-- **AWS SimuLearn: Cloud Practitioner** — AWS Skill Builder: hands-on labs solving simulated customer problems with AWS services (November 2026)
-- **AWS Certified Cloud Practitioner** (September 2026)
+- **AWS Certified Cloud Practitioner** (September 2026), followed by hands-on AWS SimuLearn labs solving simulated customer problems (completed November 2026)
 - **Data Consultant Academy** — Sparta Global (April 2025 – August 2025), followed by post-academy upskilling
 - **Level 5 Diploma in Web Application Development** — Code Institute (January 2024 – January 2025)
 - **Data Bootcamp** — Fast Futures, Avado (May 2023 – July 2023)
